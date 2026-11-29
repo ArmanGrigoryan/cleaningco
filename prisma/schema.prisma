@@ -1,0 +1,95 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ---- Shell models (keep): users, contact messages, activity log. Add the domain models below and extend Role if needed. ----
+enum Role {
+  OWNER
+  STAFF
+}
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  name         String
+  passwordHash String
+  role         Role     @default(STAFF)
+  createdAt    DateTime @default(now())
+}
+
+model Message {
+  id        String   @id @default(cuid())
+  messageNo Int      @unique @default(autoincrement())
+  name      String
+  email     String
+  topic     String
+  body      String
+  handled   Boolean  @default(false)
+  locale    String   @default("en")
+  createdAt DateTime @default(now())
+}
+
+model ActivityLog {
+  id        String   @id @default(cuid())
+  actor     String
+  action    String
+  entity    String
+  entityId  String?
+  detail    String?
+  createdAt DateTime @default(now())
+}
+
+// ---- Cleaning company domain ----
+enum JobStatus {
+  REQUESTED
+  CONFIRMED
+  DONE
+  DECLINED
+  CANCELLED
+}
+
+model Crew {
+  id     String @id @default(cuid())
+  name   String
+  active Boolean @default(true)
+  jobs   Job[]
+}
+
+/// A cleaning job requested online. The quote (hours, prices) is a snapshot computed on the server.
+model Job {
+  id             String    @id @default(cuid())
+  jobNo          Int       @unique @default(autoincrement())
+  token          String    @unique
+  name           String
+  email          String
+  phone          String
+  street         String
+  postcode       String
+  city           String
+  service        String
+  area           Int
+  bathrooms      Int
+  extras         String[]
+  frequency      String
+  date           DateTime  @db.Date
+  hours          Float
+  subtotalCents  Int
+  discountCents  Int
+  surchargeCents Int
+  totalCents     Int
+  status         JobStatus @default(REQUESTED)
+  crewId         String?
+  crew           Crew?     @relation(fields: [crewId], references: [id], onDelete: SetNull)
+  cancelFeeCents Int       @default(0)
+  note           String?
+  locale         String    @default("en")
+  createdAt      DateTime  @default(now())
+
+  @@index([date, status])
+  @@index([crewId, date])
+}

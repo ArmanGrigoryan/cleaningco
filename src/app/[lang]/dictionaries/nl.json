@@ -1,0 +1,262 @@
+{
+  "skip": "Naar de inhoud",
+  "nav": {
+    "language": "Taal",
+    "admin": "Personeel",
+    "services": "Diensten",
+    "book": "Offerte en boeken",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Privacyverklaring (plaatshouder)",
+    "demo": "Fresh Start is een portfolio-demo. Prijzen, ploegen en adressen zijn fictief."
+  },
+  "errors": {
+    "notFound": "Pagina niet gevonden",
+    "home": "Terug naar home"
+  },
+  "login": {
+    "title": "Personeel inloggen",
+    "email": "E-mail",
+    "password": "Wachtwoord",
+    "submit": "Aanmelden",
+    "invalid": "Verkeerd e-mailadres of wachtwoord.",
+    "demoHint": "Demo-accounts: owner@cleaningco.demo of planner@cleaningco.demo, wachtwoord demo1234"
+  },
+  "contact": {
+    "title": "Neem contact op",
+    "name": "Je naam",
+    "email": "E-mail",
+    "topic": "Onderwerp",
+    "body": "Je bericht",
+    "bodyHint": "Minstens 10 tekens.",
+    "hp": "Laat dit veld leeg",
+    "submit": "Bericht versturen",
+    "submitting": "Bezig met verzenden…",
+    "privacy": "We bewaren je naam, e-mail en bericht enkel om je te antwoorden.",
+    "thanksTitle": "Bedankt!",
+    "thanks": "Je bericht is binnen. We antwoorden binnen twee werkdagen.",
+    "lead": "Vragen over een offerte, sleutels of speciale wensen. We antwoorden binnen één werkdag."
+  },
+  "conterr": {
+    "INVALID": "Controleer het formulier: een naam, een geldig e-mailadres, een onderwerp en een bericht van minstens 10 tekens.",
+    "SPAM": "Je bericht lijkt spam en werd niet verstuurd.",
+    "TOO_MANY": "Te veel berichten van dit e-mailadres vandaag.",
+    "generic": "Er ging iets mis. Probeer het opnieuw."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Overzicht",
+      "messages": "Berichten",
+      "activity": "Activiteit",
+      "signOut": "Afmelden",
+      "jobs": "Opdrachten",
+      "crews": "Ploegen"
+    },
+    "forbidden": "Je hebt geen toegang tot deze pagina.",
+    "done": "Opgeslagen.",
+    "save": "Opslaan",
+    "create": "Maken",
+    "delete": "Verwijderen",
+    "edit": "Bewerken",
+    "open": "Openen",
+    "empty": "Hier staat nog niets.",
+    "ms": {
+      "title": "Berichten",
+      "markHandled": "Markeer afgehandeld",
+      "reopen": "Heropenen"
+    },
+    "activity": {
+      "title": "Activiteitengeschiedenis"
+    },
+    "errors": {
+      "INVALID": "Controleer de invoer.",
+      "NOT_FOUND": "Dat item bestaat niet.",
+      "DUPLICATE": "Dat bestaat al.",
+      "SPAM": "Afgewezen als spam.",
+      "TOO_MANY": "Te veel aanvragen.",
+      "BAD_STATE": "Dat is niet mogelijk in de huidige toestand.",
+      "FORBIDDEN": "Dat mag je niet doen.",
+      "CREW_FULL": "Die ploeg heeft die dag niet genoeg uren meer.",
+      "CREW_BUSY": "Die ploeg heeft nog bevestigde opdrachten voor de boeg.",
+      "NOT_STARTED": "De opdracht is nog niet begonnen."
+    },
+    "dashboard": {
+      "title": "Overzicht",
+      "requested": "Aanvragen te beantwoorden",
+      "confirmed": "Bevestigde opdrachten",
+      "today": "Opdrachten vandaag",
+      "done": "Opdrachten gedaan",
+      "crews": "Actieve ploegen"
+    },
+    "jb": {
+      "title": "Opdrachten",
+      "no": "Nr.",
+      "who": "Klant",
+      "job": "Opdracht",
+      "day": "Dag",
+      "price": "Prijs",
+      "hours": "Uren",
+      "status": "Status",
+      "crew": "Ploeg",
+      "assign": "Ploeg toewijzen",
+      "confirm": "Bevestigen",
+      "decline": "Weigeren",
+      "done": "Markeer als gedaan",
+      "cancel": "Annuleren (zonder kost)",
+      "load": "Ploeguren die dag"
+    },
+    "cr": {
+      "title": "Ploegen",
+      "new": "Ploeg toevoegen",
+      "name": "Naam",
+      "active": "Werkt",
+      "note": "Elke actieve ploeg kan 8 uur opdrachten per dag aan; dat bepaalt hoeveel een dag kan bevatten."
+    }
+  },
+  "meta": {
+    "homeTitle": "Fresh Start Cleaning Gent – zie je prijs, boek je dag",
+    "homeDesc": "Demo-poetsbedrijf in Gent: een directe offerte op basis van je oppervlakte, herhalingskorting en een boeking die je online kunt annuleren.",
+    "servicesTitle": "Poetsdiensten en prijzen – Fresh Start",
+    "servicesDesc": "Standaard, grote schoonmaak, verhuispoets en kantoorpoets met duidelijke prijzen, extra's en herhalingskorting.",
+    "bookTitle": "Offerte en boeken – Fresh Start",
+    "bookDesc": "Je exacte prijs verschijnt terwijl je typt. Kies een dag en we bevestigen met een ploeg."
+  },
+  "demoBanner": "Demowebsite – fictief poetsbedrijf. Boeken is gratis in deze demo: er wordt niets betaald en geen e-mail verstuurd.",
+  "privacy": {
+    "title": "Privacyverklaring (plaatshouder)",
+    "p1": "Dit is een demowebsite. Vervang deze tekst door je echte privacyverklaring voordat je live gaat.",
+    "p2": "Een boeking bewaart je naam, e-mail, telefoon, adres en de jobgegevens, enkel om de poetsbeurt te plannen en uit te voeren. Je boekingspagina is een privélink en wordt niet geïndexeerd. Demogegevens worden gewist wanneer de demo wordt gereset.",
+    "p3": "Er worden geen cookies voor tracking gebruikt en er worden geen betaalgegevens verzameld."
+  },
+  "home": {
+    "kicker": "Poetsbedrijf · Gent",
+    "title": "Ken je prijs voor je boekt.",
+    "lead": "Geef de grootte van je woning of kantoor en de prijs verschijnt meteen, btw inbegrepen. Kies een dag; een ploeg bevestigt.",
+    "cta": "Vraag een offerte",
+    "ctaServices": "Bekijk diensten",
+    "why1": "Live prijs",
+    "why1d": "De offerte volgt je keuzes: uren, extra's, herhalingskorting en zaterdagtoeslag.",
+    "why2": "Echte ploegcapaciteit",
+    "why2d": "Een dag loopt enkel vol tot wat onze ploegen echt kunnen poetsen: acht uur elk.",
+    "why3": "Eerlijk annuleren",
+    "why3d": "Annuleer gratis tot 48 uur vooraf. Later is de helft van de prijs verschuldigd.",
+    "areaTitle": "Waar we poetsen",
+    "areaText": "Gent (postcodes 9000–9052), De Pinte (9840) en Sint-Martens-Latem (9830, 9820).",
+    "servicesTitle": "Wat we poetsen"
+  },
+  "svc": {
+    "title": "Diensten en prijzen",
+    "lead": "Een poetsuur kost €38, btw inbegrepen. De uren volgen de grootte van de plaats; extra's hebben een vaste prijs.",
+    "speed": "Ongeveer {n} m² per uur",
+    "repeatYes": "Kan wekelijks, tweewekelijks of maandelijks herhaald worden",
+    "repeatNo": "Eén bezoek",
+    "extrasTitle": "Extra's",
+    "extraPrice": "{price} · ongeveer {min} min extra",
+    "discountsTitle": "Herhalingskorting en toeslagen",
+    "surcharge": "Zaterdag: +15%. Geen poetsbeurten op zondag.",
+    "cta": "Zie je exacte prijs",
+    "STANDARD": {
+      "name": "Standaard poetsbeurt",
+      "desc": "Stof, vloeren, keuken en badkamers: de gewone poetsbeurt."
+    },
+    "DEEP": {
+      "name": "Grote schoonmaak",
+      "desc": "Binnenkant van kasten, kalk, plinten: alles wat de gewone beurt overslaat."
+    },
+    "MOVE_OUT": {
+      "name": "Verhuispoets",
+      "desc": "Klaar voor de oplevering: de checklist van de verhuurder, correct afgewerkt."
+    },
+    "OFFICE": {
+      "name": "Kantoorpoets",
+      "desc": "Bureaus, keukentje en toiletten, volgens een planning die bij je team past."
+    },
+    "extra": {
+      "OVEN": "Oven",
+      "FRIDGE": "Koelkast",
+      "WINDOWS": "Ramen (binnen en buiten)",
+      "BALCONY": "Balkon of terras"
+    },
+    "freq": {
+      "ONCE": "Eenmalig",
+      "WEEKLY": "Elke week (15% korting)",
+      "BIWEEKLY": "Om de twee weken (10% korting)",
+      "MONTHLY": "Elke maand (5% korting)"
+    }
+  },
+  "bk": {
+    "title": "Offerte en boeken",
+    "lead": "Je prijs past zich aan terwijl je kiest. Er wordt niets aangerekend: een ploeg bevestigt je dag en je betaalt na de poetsbeurt.",
+    "service": "Soort poetsbeurt",
+    "area": "Oppervlakte (m²)",
+    "bathrooms": "Badkamers en toiletten",
+    "extras": "Extra's",
+    "frequency": "Hoe vaak",
+    "frequencyNote": "Enkel standaard- en kantoorpoets kan herhaald worden.",
+    "date": "Dag (maandag tot zaterdag)",
+    "dateNote": "Vanaf 2 dagen vooruit, tot 120 dagen. Ploegen komen tussen 08:00 en 10:00.",
+    "address": "Adres",
+    "street": "Straat en nummer",
+    "postcode": "Postcode",
+    "city": "Gemeente",
+    "you": "Over jou",
+    "name": "Volledige naam",
+    "email": "E-mail",
+    "phone": "Telefoon",
+    "note": "Opmerkingen voor de ploeg (optioneel)",
+    "outOfArea": "We poetsen nog niet in deze postcode.",
+    "submit": "Deze poetsbeurt aanvragen",
+    "submitting": "Versturen…",
+    "privacy": "We gebruiken je gegevens enkel om deze poetsbeurt te plannen.",
+    "hp": "Laat dit veld leeg"
+  },
+  "q": {
+    "title": "Je prijs per bezoek",
+    "hours": "Tijd ter plaatse",
+    "hoursValue": "{n} uur werk",
+    "subtotal": "Prijs voor kortingen",
+    "discount": "Herhalingskorting",
+    "surcharge": "Zaterdagtoeslag",
+    "total": "Totaal per bezoek (btw inbegrepen)",
+    "vat": "waarvan btw (21%)",
+    "invalid": "Vul de grootte van de plaats in om de prijs te zien."
+  },
+  "bkerr": {
+    "INVALID": "Controleer het formulier: grootte, datum, naam, e-mail en telefoon.",
+    "RECURRING_NOT_ALLOWED": "Enkel standaard- en kantoorpoets kan herhaald worden. Kies één bezoek voor dit type.",
+    "OUT_OF_AREA": "We poetsen nog niet in die postcode.",
+    "BAD_DATE": "Kies een dag van maandag tot zaterdag, tussen 2 en 120 dagen vooruit.",
+    "DAY_FULL": "Die dag is volgeboekt. Kies een andere dag.",
+    "SPAM": "Dit lijkt spam, dus het werd niet verstuurd.",
+    "TOO_MANY": "Te veel aanvragen van dit e-mailadres vandaag. Probeer morgen opnieuw.",
+    "generic": "Er ging iets mis. Probeer opnieuw."
+  },
+  "job": {
+    "title": "Je boeking",
+    "newNote": "Aanvraag ontvangen. Bewaar deze pagina: de link is privé en toont de status van je poetsbeurt.",
+    "status": {
+      "REQUESTED": "Aangevraagd: wacht op een ploeg",
+      "CONFIRMED": "Bevestigd",
+      "DONE": "Gedaan",
+      "DECLINED": "Geweigerd: we konden deze dag niet inplannen",
+      "CANCELLED": "Geannuleerd"
+    },
+    "when": "Dag",
+    "arrival": "De ploeg komt tussen 08:00 en 10:00",
+    "crew": "Ploeg",
+    "where": "Adres",
+    "what": "Opdracht",
+    "price": "Prijs per bezoek",
+    "fee": "Annuleringskost",
+    "cancel": "Deze boeking annuleren",
+    "policy": "Gratis annuleren tot 48 uur voor 08:00 op de dag zelf. Later is de helft van de prijs verschuldigd.",
+    "cancelledFree": "Boeking geannuleerd. Er is niets verschuldigd.",
+    "cancelledLate": "Boeking laat geannuleerd: een kost van {fee} is verschuldigd."
+  },
+  "jerr": {
+    "BAD_STATE": "Deze boeking kan niet meer gewijzigd worden.",
+    "NOT_FOUND": "Boeking niet gevonden.",
+    "INVALID": "Dat lukte niet. Probeer opnieuw."
+  }
+}

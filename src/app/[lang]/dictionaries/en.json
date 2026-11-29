@@ -1,0 +1,262 @@
+{
+  "skip": "Skip to content",
+  "nav": {
+    "language": "Language",
+    "admin": "Staff login",
+    "services": "Services",
+    "book": "Quote and book",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Privacy notice (placeholder)",
+    "demo": "Fresh Start is a portfolio demo. Prices, crews and addresses are fictional."
+  },
+  "errors": {
+    "notFound": "Page not found",
+    "home": "Back to home"
+  },
+  "login": {
+    "title": "Staff login",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "invalid": "Wrong email or password.",
+    "demoHint": "Demo accounts: owner@cleaningco.demo or planner@cleaningco.demo, password demo1234"
+  },
+  "contact": {
+    "title": "Contact us",
+    "name": "Your name",
+    "email": "Email",
+    "topic": "Topic",
+    "body": "Your message",
+    "bodyHint": "At least 10 characters.",
+    "hp": "Leave this field empty",
+    "submit": "Send message",
+    "submitting": "Sending…",
+    "privacy": "We keep your name, email and message only to answer you.",
+    "thanksTitle": "Thank you!",
+    "thanks": "Your message is in. We reply within two working days.",
+    "lead": "Questions about a quote, keys or special wishes. We reply within one working day."
+  },
+  "conterr": {
+    "INVALID": "Please check the form: a name, a valid email, a topic and a message of at least 10 characters.",
+    "SPAM": "Your message looks like spam and was not sent.",
+    "TOO_MANY": "Too many messages from this email today.",
+    "generic": "Something went wrong. Please try again."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Dashboard",
+      "messages": "Messages",
+      "activity": "Activity",
+      "signOut": "Sign out",
+      "jobs": "Jobs",
+      "crews": "Crews"
+    },
+    "forbidden": "You do not have access to this page.",
+    "done": "Saved.",
+    "save": "Save",
+    "create": "Create",
+    "delete": "Delete",
+    "edit": "Edit",
+    "open": "Open",
+    "empty": "Nothing here yet.",
+    "ms": {
+      "title": "Messages",
+      "markHandled": "Mark handled",
+      "reopen": "Reopen"
+    },
+    "activity": {
+      "title": "Activity history"
+    },
+    "errors": {
+      "INVALID": "Please check the input.",
+      "NOT_FOUND": "That item does not exist.",
+      "DUPLICATE": "That already exists.",
+      "SPAM": "Rejected as spam.",
+      "TOO_MANY": "Too many requests.",
+      "BAD_STATE": "That is not possible in the current state.",
+      "FORBIDDEN": "You are not allowed to do that.",
+      "CREW_FULL": "That crew does not have enough hours left that day.",
+      "CREW_BUSY": "That crew still has confirmed jobs ahead.",
+      "NOT_STARTED": "The job has not started yet."
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "requested": "Requests to answer",
+      "confirmed": "Confirmed jobs",
+      "today": "Jobs today",
+      "done": "Jobs done",
+      "crews": "Active crews"
+    },
+    "jb": {
+      "title": "Jobs",
+      "no": "No.",
+      "who": "Customer",
+      "job": "Job",
+      "day": "Day",
+      "price": "Price",
+      "hours": "Hours",
+      "status": "Status",
+      "crew": "Crew",
+      "assign": "Assign crew",
+      "confirm": "Confirm",
+      "decline": "Decline",
+      "done": "Mark done",
+      "cancel": "Cancel (no fee)",
+      "load": "Crew hours that day"
+    },
+    "cr": {
+      "title": "Crews",
+      "new": "Add a crew",
+      "name": "Name",
+      "active": "Working",
+      "note": "Each active crew can take 8 hours of jobs a day; that sets how much a day can hold."
+    }
+  },
+  "meta": {
+    "homeTitle": "Fresh Start Cleaning Ghent – see your price, book your day",
+    "homeDesc": "Demo cleaning company in Ghent: an instant quote from your floor area, repeat discounts and a booking you can cancel online.",
+    "servicesTitle": "Cleaning services and prices – Fresh Start",
+    "servicesDesc": "Standard, deep, move-out and office cleaning with clear prices, extras and repeat discounts.",
+    "bookTitle": "Get a quote and book – Fresh Start",
+    "bookDesc": "Your exact price appears as you type. Pick a day and we confirm by crew."
+  },
+  "demoBanner": "Demo website – fictional cleaning company. Booking is free in this demo: no payment is taken and no email is sent.",
+  "privacy": {
+    "title": "Privacy notice (placeholder)",
+    "p1": "This is a demo website. Replace this text with your real privacy notice before going live.",
+    "p2": "A booking stores your name, email, phone, address and the job details, only to plan and carry out the clean. Your booking page is a private link and is not indexed. Demo data is wiped when the demo is reset.",
+    "p3": "No cookies are used for tracking and no payment details are collected."
+  },
+  "home": {
+    "kicker": "Cleaning company · Ghent",
+    "title": "Know your price before you book.",
+    "lead": "Tell us the size of your home or office and the price appears at once, VAT included. Pick a day; a crew confirms.",
+    "cta": "Get a quote",
+    "ctaServices": "See services",
+    "why1": "Live price",
+    "why1d": "The quote follows your choices: hours, extras, repeat discount and Saturday surcharge.",
+    "why2": "Real crew capacity",
+    "why2d": "A day only fills up to what our crews can really clean: eight hours each.",
+    "why3": "Fair cancelling",
+    "why3d": "Cancel free until 48 hours before. Later, half the price is due.",
+    "areaTitle": "Where we clean",
+    "areaText": "Ghent (postcodes 9000–9052), De Pinte (9840) and Sint-Martens-Latem (9830, 9820).",
+    "servicesTitle": "What we clean"
+  },
+  "svc": {
+    "title": "Services and prices",
+    "lead": "One cleaning hour costs €38, VAT included. The hours follow the size of the place; extras have a fixed price.",
+    "speed": "About {n} m² per hour",
+    "repeatYes": "Can repeat weekly, every two weeks or monthly",
+    "repeatNo": "A single visit",
+    "extrasTitle": "Extras",
+    "extraPrice": "{price} · about {min} min extra",
+    "discountsTitle": "Repeat discounts and surcharges",
+    "surcharge": "Saturday: +15%. No cleaning on Sundays.",
+    "cta": "Get your exact price",
+    "STANDARD": {
+      "name": "Standard clean",
+      "desc": "Dusting, floors, kitchen and bathrooms: the regular tidy-up."
+    },
+    "DEEP": {
+      "name": "Deep clean",
+      "desc": "Inside cupboards, limescale, skirting boards: everything the regular clean skips."
+    },
+    "MOVE_OUT": {
+      "name": "Move-out clean",
+      "desc": "Hand-over ready: the landlord's checklist, done properly."
+    },
+    "OFFICE": {
+      "name": "Office clean",
+      "desc": "Desks, kitchenette and toilets, on a schedule that suits your team."
+    },
+    "extra": {
+      "OVEN": "Oven",
+      "FRIDGE": "Fridge",
+      "WINDOWS": "Windows (inside and out)",
+      "BALCONY": "Balcony or terrace"
+    },
+    "freq": {
+      "ONCE": "Once",
+      "WEEKLY": "Every week (15% off)",
+      "BIWEEKLY": "Every two weeks (10% off)",
+      "MONTHLY": "Every month (5% off)"
+    }
+  },
+  "bk": {
+    "title": "Quote and book",
+    "lead": "Your price updates as you choose. Nothing is charged: a crew confirms your day and you pay after the clean.",
+    "service": "Type of clean",
+    "area": "Floor area (m²)",
+    "bathrooms": "Bathrooms and toilets",
+    "extras": "Extras",
+    "frequency": "How often",
+    "frequencyNote": "Only standard and office cleans can repeat.",
+    "date": "Day (Monday to Saturday)",
+    "dateNote": "From 2 days ahead, up to 120 days. Crews arrive between 08:00 and 10:00.",
+    "address": "Address",
+    "street": "Street and number",
+    "postcode": "Postcode",
+    "city": "City",
+    "you": "About you",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "note": "Notes for the crew (optional)",
+    "outOfArea": "We do not clean in this postcode yet.",
+    "submit": "Request this clean",
+    "submitting": "Sending…",
+    "privacy": "We only use your details to plan this clean.",
+    "hp": "Leave this field empty"
+  },
+  "q": {
+    "title": "Your price per visit",
+    "hours": "Time on site",
+    "hoursValue": "{n} hours of work",
+    "subtotal": "Price before discounts",
+    "discount": "Repeat discount",
+    "surcharge": "Saturday surcharge",
+    "total": "Total per visit (VAT included)",
+    "vat": "of which VAT (21%)",
+    "invalid": "Fill in the size of the place to see the price."
+  },
+  "bkerr": {
+    "INVALID": "Please check the form: size, date, name, email and phone.",
+    "RECURRING_NOT_ALLOWED": "Only standard and office cleans can repeat. Pick one visit for this type.",
+    "OUT_OF_AREA": "We do not clean in that postcode yet.",
+    "BAD_DATE": "Pick a day from Monday to Saturday, between 2 and 120 days ahead.",
+    "DAY_FULL": "That day is fully booked. Please pick another day.",
+    "SPAM": "This looks like spam, so it was not sent.",
+    "TOO_MANY": "Too many requests from this email today. Try again tomorrow.",
+    "generic": "Something went wrong. Please try again."
+  },
+  "job": {
+    "title": "Your booking",
+    "newNote": "Request received. Keep this page: the link is private and shows the status of your clean.",
+    "status": {
+      "REQUESTED": "Requested: waiting for a crew",
+      "CONFIRMED": "Confirmed",
+      "DONE": "Done",
+      "DECLINED": "Declined: we could not fit this day",
+      "CANCELLED": "Cancelled"
+    },
+    "when": "Day",
+    "arrival": "Crew arrives between 08:00 and 10:00",
+    "crew": "Crew",
+    "where": "Address",
+    "what": "Job",
+    "price": "Price per visit",
+    "fee": "Cancellation fee",
+    "cancel": "Cancel this booking",
+    "policy": "Free cancellation until 48 hours before 08:00 on the day. Later, half the price is due.",
+    "cancelledFree": "Booking cancelled. Nothing is due.",
+    "cancelledLate": "Booking cancelled late: a fee of {fee} is due."
+  },
+  "jerr": {
+    "BAD_STATE": "This booking can no longer be changed.",
+    "NOT_FOUND": "Booking not found.",
+    "INVALID": "That did not work. Please try again."
+  }
+}

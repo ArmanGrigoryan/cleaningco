@@ -1,0 +1,262 @@
+{
+  "skip": "Aller au contenu",
+  "nav": {
+    "language": "Langue",
+    "admin": "Connexion équipe",
+    "services": "Services",
+    "book": "Devis et réservation",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Notice de confidentialité (espace réservé)",
+    "demo": "Fresh Start est une démo de portfolio. Prix, équipes et adresses sont fictifs."
+  },
+  "errors": {
+    "notFound": "Page introuvable",
+    "home": "Retour à l'accueil"
+  },
+  "login": {
+    "title": "Connexion équipe",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "submit": "Se connecter",
+    "invalid": "E-mail ou mot de passe incorrect.",
+    "demoHint": "Comptes démo : owner@cleaningco.demo ou planner@cleaningco.demo, mot de passe demo1234"
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "name": "Votre nom",
+    "email": "E-mail",
+    "topic": "Sujet",
+    "body": "Votre message",
+    "bodyHint": "Au moins 10 caractères.",
+    "hp": "Laissez ce champ vide",
+    "submit": "Envoyer le message",
+    "submitting": "Envoi…",
+    "privacy": "Nous gardons votre nom, e-mail et message uniquement pour vous répondre.",
+    "thanksTitle": "Merci !",
+    "thanks": "Votre message est bien reçu. Nous répondons sous deux jours ouvrables.",
+    "lead": "Questions sur un devis, des clés ou des souhaits particuliers. Nous répondons sous un jour ouvrable."
+  },
+  "conterr": {
+    "INVALID": "Vérifiez le formulaire : un nom, un e-mail valide, un sujet et un message d'au moins 10 caractères.",
+    "SPAM": "Votre message ressemble à du spam et n'a pas été envoyé.",
+    "TOO_MANY": "Trop de messages de cet e-mail aujourd'hui.",
+    "generic": "Une erreur s'est produite. Veuillez réessayer."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Tableau de bord",
+      "messages": "Messages",
+      "activity": "Activité",
+      "signOut": "Se déconnecter",
+      "jobs": "Travaux",
+      "crews": "Équipes"
+    },
+    "forbidden": "Vous n'avez pas accès à cette page.",
+    "done": "Enregistré.",
+    "save": "Enregistrer",
+    "create": "Créer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "open": "Ouvrir",
+    "empty": "Rien ici pour le moment.",
+    "ms": {
+      "title": "Messages",
+      "markHandled": "Marquer traité",
+      "reopen": "Rouvrir"
+    },
+    "activity": {
+      "title": "Historique d'activité"
+    },
+    "errors": {
+      "INVALID": "Vérifiez la saisie.",
+      "NOT_FOUND": "Cet élément n'existe pas.",
+      "DUPLICATE": "Cela existe déjà.",
+      "SPAM": "Rejeté comme spam.",
+      "TOO_MANY": "Trop de demandes.",
+      "BAD_STATE": "Ce n'est pas possible dans l'état actuel.",
+      "FORBIDDEN": "Vous n'êtes pas autorisé à faire cela.",
+      "CREW_FULL": "Cette équipe n'a plus assez d'heures ce jour-là.",
+      "CREW_BUSY": "Cette équipe a encore des travaux confirmés à venir.",
+      "NOT_STARTED": "Le travail n'a pas encore commencé."
+    },
+    "dashboard": {
+      "title": "Tableau de bord",
+      "requested": "Demandes à traiter",
+      "confirmed": "Travaux confirmés",
+      "today": "Travaux aujourd'hui",
+      "done": "Travaux effectués",
+      "crews": "Équipes actives"
+    },
+    "jb": {
+      "title": "Travaux",
+      "no": "N°",
+      "who": "Client",
+      "job": "Travail",
+      "day": "Jour",
+      "price": "Prix",
+      "hours": "Heures",
+      "status": "Statut",
+      "crew": "Équipe",
+      "assign": "Affecter une équipe",
+      "confirm": "Confirmer",
+      "decline": "Refuser",
+      "done": "Marquer comme effectué",
+      "cancel": "Annuler (sans frais)",
+      "load": "Heures d'équipe ce jour-là"
+    },
+    "cr": {
+      "title": "Équipes",
+      "new": "Ajouter une équipe",
+      "name": "Nom",
+      "active": "En service",
+      "note": "Chaque équipe active peut faire 8 heures de travaux par jour ; cela fixe la capacité d'un jour."
+    }
+  },
+  "meta": {
+    "homeTitle": "Fresh Start Nettoyage Gand – voyez votre prix, réservez votre jour",
+    "homeDesc": "Société de nettoyage de démonstration à Gand : devis instantané selon la surface, remises de récurrence et réservation annulable en ligne.",
+    "servicesTitle": "Services de nettoyage et prix – Fresh Start",
+    "servicesDesc": "Ménage standard, grand nettoyage, déménagement et bureaux avec prix clairs, options et remises.",
+    "bookTitle": "Devis et réservation – Fresh Start",
+    "bookDesc": "Votre prix exact s'affiche pendant la saisie. Choisissez un jour et nous confirmons avec une équipe."
+  },
+  "demoBanner": "Site de démonstration – société fictive. La réservation est gratuite dans cette démo : aucun paiement, aucun e-mail.",
+  "privacy": {
+    "title": "Notice de confidentialité (espace réservé)",
+    "p1": "Ceci est un site de démonstration. Remplacez ce texte par votre véritable notice de confidentialité avant la mise en ligne.",
+    "p2": "Une réservation conserve votre nom, e-mail, téléphone, adresse et les détails du travail, uniquement pour planifier et réaliser le nettoyage. Votre page de réservation est un lien privé et n'est pas indexée. Les données de démo sont effacées lors de la réinitialisation.",
+    "p3": "Aucun cookie de suivi n'est utilisé et aucune donnée de paiement n'est collectée."
+  },
+  "home": {
+    "kicker": "Société de nettoyage · Gand",
+    "title": "Connaissez votre prix avant de réserver.",
+    "lead": "Indiquez la taille de votre logement ou bureau et le prix s'affiche aussitôt, TVA comprise. Choisissez un jour ; une équipe confirme.",
+    "cta": "Obtenir un devis",
+    "ctaServices": "Voir les services",
+    "why1": "Prix en direct",
+    "why1d": "Le devis suit vos choix : heures, options, remise de récurrence et supplément du samedi.",
+    "why2": "Vraie capacité des équipes",
+    "why2d": "Un jour ne se remplit que dans la limite de ce que nos équipes peuvent nettoyer : huit heures chacune.",
+    "why3": "Annulation équitable",
+    "why3d": "Annulez gratuitement jusqu'à 48 heures avant. Après, la moitié du prix est due.",
+    "areaTitle": "Où nous nettoyons",
+    "areaText": "Gand (codes postaux 9000–9052), De Pinte (9840) et Sint-Martens-Latem (9830, 9820).",
+    "servicesTitle": "Ce que nous nettoyons"
+  },
+  "svc": {
+    "title": "Services et prix",
+    "lead": "Une heure de nettoyage coûte 38 €, TVA comprise. Les heures suivent la taille du lieu ; les options ont un prix fixe.",
+    "speed": "Environ {n} m² par heure",
+    "repeatYes": "Peut se répéter chaque semaine, toutes les deux semaines ou chaque mois",
+    "repeatNo": "Une seule visite",
+    "extrasTitle": "Options",
+    "extraPrice": "{price} · environ {min} min en plus",
+    "discountsTitle": "Remises de récurrence et suppléments",
+    "surcharge": "Samedi : +15 %. Pas de nettoyage le dimanche.",
+    "cta": "Voir votre prix exact",
+    "STANDARD": {
+      "name": "Ménage standard",
+      "desc": "Poussière, sols, cuisine et salles de bain : le ménage régulier."
+    },
+    "DEEP": {
+      "name": "Grand nettoyage",
+      "desc": "Intérieur des placards, calcaire, plinthes : tout ce que le ménage régulier oublie."
+    },
+    "MOVE_OUT": {
+      "name": "Nettoyage de déménagement",
+      "desc": "Prêt pour l'état des lieux : la liste du propriétaire, faite correctement."
+    },
+    "OFFICE": {
+      "name": "Nettoyage de bureaux",
+      "desc": "Bureaux, coin cuisine et toilettes, selon un planning adapté à votre équipe."
+    },
+    "extra": {
+      "OVEN": "Four",
+      "FRIDGE": "Frigo",
+      "WINDOWS": "Vitres (intérieur et extérieur)",
+      "BALCONY": "Balcon ou terrasse"
+    },
+    "freq": {
+      "ONCE": "Une fois",
+      "WEEKLY": "Chaque semaine (15 % de remise)",
+      "BIWEEKLY": "Toutes les deux semaines (10 % de remise)",
+      "MONTHLY": "Chaque mois (5 % de remise)"
+    }
+  },
+  "bk": {
+    "title": "Devis et réservation",
+    "lead": "Votre prix s'adapte à vos choix. Rien n'est facturé : une équipe confirme votre jour et vous payez après le nettoyage.",
+    "service": "Type de nettoyage",
+    "area": "Surface (m²)",
+    "bathrooms": "Salles de bain et toilettes",
+    "extras": "Options",
+    "frequency": "Fréquence",
+    "frequencyNote": "Seuls le ménage standard et les bureaux peuvent se répéter.",
+    "date": "Jour (du lundi au samedi)",
+    "dateNote": "À partir de 2 jours, jusqu'à 120 jours. Les équipes arrivent entre 8 h et 10 h.",
+    "address": "Adresse",
+    "street": "Rue et numéro",
+    "postcode": "Code postal",
+    "city": "Commune",
+    "you": "À propos de vous",
+    "name": "Nom complet",
+    "email": "E-mail",
+    "phone": "Téléphone",
+    "note": "Remarques pour l'équipe (facultatif)",
+    "outOfArea": "Nous ne nettoyons pas encore dans ce code postal.",
+    "submit": "Demander ce nettoyage",
+    "submitting": "Envoi…",
+    "privacy": "Nous n'utilisons vos données que pour planifier ce nettoyage.",
+    "hp": "Laissez ce champ vide"
+  },
+  "q": {
+    "title": "Votre prix par visite",
+    "hours": "Durée sur place",
+    "hoursValue": "{n} heures de travail",
+    "subtotal": "Prix avant remises",
+    "discount": "Remise de récurrence",
+    "surcharge": "Supplément du samedi",
+    "total": "Total par visite (TVA comprise)",
+    "vat": "dont TVA (21 %)",
+    "invalid": "Indiquez la taille du lieu pour voir le prix."
+  },
+  "bkerr": {
+    "INVALID": "Vérifiez le formulaire : taille, date, nom, e-mail et téléphone.",
+    "RECURRING_NOT_ALLOWED": "Seuls le ménage standard et les bureaux peuvent se répéter. Choisissez une visite pour ce type.",
+    "OUT_OF_AREA": "Nous ne nettoyons pas encore dans ce code postal.",
+    "BAD_DATE": "Choisissez un jour du lundi au samedi, entre 2 et 120 jours à l'avance.",
+    "DAY_FULL": "Ce jour est complet. Choisissez un autre jour.",
+    "SPAM": "Cela ressemble à du spam, donc rien n'a été envoyé.",
+    "TOO_MANY": "Trop de demandes pour cet e-mail aujourd'hui. Réessayez demain.",
+    "generic": "Une erreur est survenue. Réessayez."
+  },
+  "job": {
+    "title": "Votre réservation",
+    "newNote": "Demande reçue. Gardez cette page : le lien est privé et affiche l'état de votre nettoyage.",
+    "status": {
+      "REQUESTED": "Demandée : en attente d'une équipe",
+      "CONFIRMED": "Confirmée",
+      "DONE": "Effectuée",
+      "DECLINED": "Refusée : nous n'avons pas pu planifier ce jour",
+      "CANCELLED": "Annulée"
+    },
+    "when": "Jour",
+    "arrival": "L'équipe arrive entre 8 h et 10 h",
+    "crew": "Équipe",
+    "where": "Adresse",
+    "what": "Travail",
+    "price": "Prix par visite",
+    "fee": "Frais d'annulation",
+    "cancel": "Annuler cette réservation",
+    "policy": "Annulation gratuite jusqu'à 48 heures avant 8 h le jour même. Après, la moitié du prix est due.",
+    "cancelledFree": "Réservation annulée. Rien n'est dû.",
+    "cancelledLate": "Réservation annulée tardivement : des frais de {fee} sont dus."
+  },
+  "jerr": {
+    "BAD_STATE": "Cette réservation ne peut plus être modifiée.",
+    "NOT_FOUND": "Réservation introuvable.",
+    "INVALID": "Cela n'a pas fonctionné. Réessayez."
+  }
+}
